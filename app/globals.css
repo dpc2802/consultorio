@@ -1,26 +1,70 @@
 @import "tailwindcss";
 
+@theme {
+  --color-lila-deep: #70479E;
+  --color-lila-mid: #9D63D9;
+  --color-lila-brand: #e5b3fe;
+  --color-lila-bright: #e5b3fe;
+  --color-lila-soft: #EED6FF;
+  --color-lila-light: #F4E6FF;
+  --color-lila-pale: #F9F2FF;
+  --color-lila-ghost: #FDFBFF;
+  --color-ink: #251833;
+  --color-ink-2: #402E54;
+  --color-mid: #7B6B8A;
+  --color-light: #B5A8C4;
+  --color-surface: #F9F2FF;
+  --color-off-white: #FFFFFF;
+  --color-border-lila: rgba(229, 179, 254, 0.4);
+  --color-wa: #25D366;
+  
+  --font-family-playfair: var(--font-playfair-display);
+  --font-family-inter: var(--font-inter);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-lila-deep: #70479E;
+  --color-lila-mid: #9D63D9;
+  --color-lila-brand: #e5b3fe;
+  --color-lila-bright: #e5b3fe;
+  --color-lila-soft: #EED6FF;
+  --color-lila-light: #F4E6FF;
+  --color-lila-pale: #F9F2FF;
+  --color-lila-ghost: #FDFBFF;
+  --color-ink: #251833;
+  --color-ink-2: #402E54;
+  --color-mid: #7B6B8A;
+  --color-light: #B5A8C4;
+  --color-surface: #F9F2FF;
+  --color-off-white: #FFFFFF;
+  --color-border-lila: rgba(229, 179, 254, 0.4);
+  --color-bd: rgba(112, 71, 158, 0.12);
+  --color-bd2: rgba(112, 71, 158, 0.2);
+  --color-wa: #25D366;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-off-white);
+    color: var(--color-ink);
+    font-family: var(--font-inter), sans-serif;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-lila-ghost); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-light); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-mid); 
 }

@@ -1,0 +1,18 @@
+export const siteConfig = {
+  name: "Nova Dental Studio",
+  tagline: "Tu sonrisa, nuestra especialidad",
+  phone: "+57 (300) 123-4567",
+  whatsapp: "573001234567",
+  address: "Centro Empresarial Premium, Torre A",
+  city: "Bogotá",
+  schedule: "Lunes a Sábado · 8:00am – 6:00pm",
+  instagram: "@novadentalstudio",
+  facebook: "https://facebook.com/novadentalstudio",
+  googleMaps: "https://maps.google.com",
+  firstConsultFree: true,
+  rating: "4.9",
+  reviewCount: "500+",
+  yearsExperience: "15+",
+  satisfactionRate: "98%",
+  specialties: "6",
+};
